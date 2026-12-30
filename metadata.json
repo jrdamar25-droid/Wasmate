@@ -1,0 +1,6 @@
+{
+  "name": "LipatRapi",
+  "description": "Layanan laundry online khusus mahasiswa dengan penjemputan dan pengantaran kos, pilihan paket lengkap, kalkulator biaya transparan, dan pelacakan pesanan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
